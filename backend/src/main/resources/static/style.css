@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background: #eef0f5;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 60px 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  width: 100%;
+  max-width: 560px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c2c54;
+  margin-bottom: 30px;
+}
+
+input[type="text"],
+select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #5352ed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4243c9;
+}
+
+.hidden {
+  display: none;
+}
+
+.error {
+  color: #c0392b;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+#loading-msg {
+  color: #555;
+  margin-top: 10px;
+}
+
+.question-block {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #eee;
+}
+
+.question-text {
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+.option-label {
+  display: block;
+  padding: 10px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.option-label:hover {
+  background: #f2f2f8;
+}
+
+#score-display {
+  text-align: center;
+  color: #2c2c54;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Quiz Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- SCREEN 1: the setup form (topic, difficulty, question count) -->
+  <div id="form-section" class="card">
+    <h1>AI Quiz Generator</h1>
+    <input type="text" id="topic" placeholder="Enter a topic (e.g. Data Structures)">
+
+    <select id="difficulty">
+      <option value="easy">Easy</option>
+      <option value="medium">Medium</option>
+      <option value="hard">Hard</option>
+    </select>
+
+    <select id="numQuestions">
+      <option value="5">5 Questions</option>
+      <option value="10">10 Questions</option>
+    </select>
+
+    <button onclick="startQuiz()">Generate Quiz</button>
+    <p id="loading-msg" class="hidden">Generating your quiz, please wait...</p>
+    <p id="error-msg" class="error hidden"></p>
+  </div>
+
+  <!-- SCREEN 2: the actual quiz questions (hidden until quiz is generated) -->
+  <div id="quiz-section" class="card hidden">
+    <div id="questions-container"></div>
+    <button onclick="submitQuiz()">Submit</button>
+  </div>
+
+  <!-- SCREEN 3: final score (hidden until quiz is submitted) -->
+  <div id="result-section" class="card hidden">
+    <h2 id="score-display"></h2>
+    <button onclick="location.reload()">Try Another Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
